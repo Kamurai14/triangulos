@@ -22,5 +22,13 @@ void main() {
   
   test('no puede tener numeros negativos', () {
     expect(()=>calcularTriangulo(-1, -1, -1), throwsA(isA<NoEsUnTrianguloExcepcion>()));
+    expect(()=>calcularTriangulo(-6, -4, -3), throwsA(isA<NoEsUnTrianguloExcepcion>()));
   });
+  test('debe funcionar con números grandes', () {
+      expect(calcularTriangulo(999, 1000, 1001), 'Escaleno');
+      expect(calcularTriangulo(999, 999, 999), 'Equilatero');
+      expect(calcularTriangulo(777, 777, 500), 'Isoceles');
+    });
+
+
 }
