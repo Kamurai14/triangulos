@@ -39,4 +39,8 @@ void main() {
     test('Solo hay un numero valido', () {
       expect(()=> calcularTriangulo(1, 0, 0), throwsA(isA<NoEsUnTrianguloExcepcion>()));
     });
+
+    test('Hay un numero negativo y uno decimal', () {
+      expect(()=> calcularTriangulo(5, -5, 5.5), throwsA(isA<NoEsUnTrianguloExcepcion>()));
+    });
 }
