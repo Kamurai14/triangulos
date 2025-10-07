@@ -20,4 +20,7 @@ void main() {
     expect(calcularTriangulo(2,5,5), 'Isoceles');
   });
   
+  test('no puede tener numeros negativos', () {
+    expect(()=>calcularTriangulo(-1, -1, -1), throwsA(isA<NoEsUnTrianguloExcepcion>()));
+  });
 }
