@@ -29,6 +29,12 @@ void main() {
       expect(calcularTriangulo(999, 999, 999), 'Equilatero');
       expect(calcularTriangulo(777, 777, 500), 'Isoceles');
     });
+    
+    test('Numeros decimales', () {
+      expect(calcularTriangulo(2.5, 2.5, 2.5), 'Equilatero');
+      expect(calcularTriangulo(5.5, 5.5, 2.5), 'Isoceles');
+      expect(calcularTriangulo(6.6, 4.4, 3.3), 'Escaleno');
+    });
 
 
 }
