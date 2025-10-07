@@ -16,5 +16,9 @@ void main() {
     var triangulo = [3,3,3];
     expect(()=> calcularTriangulo(triangulo), 'Equilatero');
   });
+    test('debe de ser escaleno', () {
+    var triangulo = [3,4,2];
+    expect(()=> calcularTriangulo(triangulo), 'Escaleno');
+  });
 
 }
