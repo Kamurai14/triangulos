@@ -20,5 +20,10 @@ void main() {
     var triangulo = [3,4,2];
     expect(()=> calcularTriangulo(triangulo), 'Escaleno');
   });
+    test('debe de ser isoceles', () {
+    var triangulo = [2,2,1];
+    expect(()=> calcularTriangulo(triangulo), 'Isoceles');
+  });
+
 
 }
