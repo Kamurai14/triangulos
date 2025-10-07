@@ -36,5 +36,7 @@ void main() {
       expect(calcularTriangulo(6.6, 4.4, 3.3), 'Escaleno');
     });
 
-
+    test('Solo hay un numero valido', () {
+      expect(()=> calcularTriangulo(1, 0, 0), throwsA(isA<NoEsUnTrianguloExcepcion>()));
+    });
 }
