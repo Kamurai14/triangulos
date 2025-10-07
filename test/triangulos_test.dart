@@ -3,7 +3,12 @@ import 'package:test/test.dart';
 
 void main() {
   test('No es un triangulo', () {
-    var triangulo = [1,2];
-    expect(() => CalcularTriangulo(triangulo), throwsA(isA<EsUnTrianguloExcepcion>()));
+    var triangulo = [1,2,0];
+    expect(() => calcularTriangulo(triangulo), throwsA(isA<EsUnTrianguloExcepcion>()));
+  });
+
+  test('Esta vacio', () {
+    var triangulo = [];
+    expect(() => calcularTriangulo(triangulo), throwsA(isA<EsUnTrianguloExcepcion>()));
   });
 }
