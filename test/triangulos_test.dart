@@ -11,4 +11,10 @@ void main() {
     var triangulo = [];
     expect(() => calcularTriangulo(triangulo), throwsA(isA<EsUnTrianguloExcepcion>()));
   });
+
+  test('debe de ser equilatero', () {
+    var triangulo = [3,3,3];
+    expect(()=> calcularTriangulo(triangulo), 'Equilatero');
+  });
+
 }
